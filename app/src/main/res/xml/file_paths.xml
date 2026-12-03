@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Directories exposed through FileProvider (authority: ${applicationId}.fileprovider). -->
+<paths>
+    <!-- Rendered MP4 files waiting to be shared or copied into MediaStore. -->
+    <cache-path
+        name="exports"
+        path="exports/" />
+    <!-- Bundled music tracks synthesised on-device. -->
+    <cache-path
+        name="audio"
+        path="audio/" />
+    <!-- Persistent copies of finished videos kept for the "Recent videos" list. -->
+    <files-path
+        name="videos"
+        path="videos/" />
+</paths>
