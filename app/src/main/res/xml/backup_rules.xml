@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Auto Backup rules for Android 11 and lower. Rendered videos are large and are already
+     saved to the public Movies folder, so they are excluded. -->
+<full-backup-content>
+    <exclude
+        domain="file"
+        path="videos/" />
+</full-backup-content>

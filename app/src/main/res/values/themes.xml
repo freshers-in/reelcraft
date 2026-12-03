@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The visual theme lives in Compose (Material 3). This window theme only removes the
+         action bar and sets an edge-to-edge friendly background before Compose draws. -->
+    <style name="Theme.PhotoReelMaker" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/splash_background</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+</resources>
