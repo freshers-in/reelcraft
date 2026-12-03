@@ -12,13 +12,13 @@ has no INTERNET permission.
 | Android Gradle Plugin | 9.4.0 (built-in Kotlin) |
 | Gradle | 9.6.0 (wrapper included) |
 | Kotlin / Compose compiler | 2.5.0 |
-| compileSdk / targetSdk / minSdk | 37 / 35 / 26 |
+| compileSdk / targetSdk / minSdk | 37.1 / 35 / 26 |
 | Compose BOM | 2026.11.01 |
 | Media3 (Transformer, Effect, ExoPlayer, UI) | 1.11.1 |
 | Coil | 3.6.3 (`io.coil-kt.coil3:coil-compose`) |
 | JDK | 17 or newer |
 
-`compileSdk` is 37 because the current stable AndroidX libraries require it. `targetSdk`
+`compileSdk` is 37.1 because the current stable AndroidX libraries require it. `targetSdk`
 stays at 35 (Android 15), so runtime behaviour is unchanged.
 
 Open the project in Android Studio, or run `./gradlew assembleDebug` / `./gradlew testDebugUnitTest`.

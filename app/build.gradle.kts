@@ -8,7 +8,12 @@ plugins {
 
 android {
     namespace = "com.reelcraft.photoreel"
-    compileSdk = 37
+    // Compose 1.13 and Core 1.19 require Android API 37.1 to compile against.
+    compileSdk {
+        version = release(37) {
+            minorApiLevel = 1
+        }
+    }
 
     defaultConfig {
         applicationId = "com.reelcraft.photoreel"
